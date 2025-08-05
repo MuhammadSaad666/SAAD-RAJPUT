@@ -1,0 +1,26 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.banner{
+  background-image:url(https://preview.colorlib.com/theme/dizzi/img/banner_img.png);
+  background-size: cover;
+  height: 85vh;
+
+}
+ul a{
+  position: relative;
+}
+ul a::after{
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1px;
+  background: #64f00d;
+  transition: width .5s;
+  bottom: -8px;
+  left: 0;
+}
+ul a:hover::after{
+ width: 100%;
+}

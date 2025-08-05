@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- telwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font icon cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="banner text-white">
+      <header
+        class="flex justify-between container mx-auto p-10 flex-wrap items-center"
+      >
+        <a href="">
+          <img
+            src="https://preview.colorlib.com/theme/dizzi/img/logo.png"
+            alt="logo"
+          />
+        </a>
+        <button class="md:hidden text-2xl text-white">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="flex md:gap-8 gap-6 max-md:w-full max-md:flex-col">
+          <li><a href="">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Services</a></li>
+          <li><a href="">Blog</a></li>
+          <li class="relative group">
+            <a href="">Pages <i class="fa-solid fa-angle-down"></i></a>
+            <ul
+              class="bg-white text-black p-4 absolute top-9 w-28 rounded-lg scale-y-0 group-hover:scale-y-100 origin-top duration-300"
+            >
+              <li><a href="">Page 1</a></li>
+              <li><a href="">Page 2</a></li>
+              <li><a href="">Page 3</a></li>
+            </ul>
+          </li>
+          <li><a href="">Contact</a></li>
+        </ul>
+
+        <div class="space-x-6 max-md:hidden text-sm">
+          <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-dribbble"></i></a>
+        </div>
+      </header>
+      <h2 class="mt-40 ml-60 text-[20px] font-medium">We Are Digital Agency</h2>
+      <h1 class="mt-10 ml-60 text-[70px] font-medium">Digital and <span class="mb-10  text-[70 px] font-medium "> innovative idea </span></h1>
+    </section>
+  </body>
+</html>
