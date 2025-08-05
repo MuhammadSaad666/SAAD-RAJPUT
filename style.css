@@ -5,7 +5,7 @@ body {
 .banner{
   background-image:url(https://preview.colorlib.com/theme/dizzi/img/banner_img.png);
   background-size: cover;
-  height: 85vh;
+  min-height: 85vh;
 
 }
 ul a{

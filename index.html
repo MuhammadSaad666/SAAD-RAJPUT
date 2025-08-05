@@ -27,7 +27,7 @@
   <body>
     <section class="banner text-white">
       <header
-        class="flex justify-between container mx-auto p-10 flex-wrap items-center"
+        class="flex justify-between container mx-auto py-10 px-5 flex-wrap items-center"
       >
         <a href="">
           <img
@@ -35,10 +35,12 @@
             alt="logo"
           />
         </a>
-        <button class="md:hidden text-2xl text-white">
+        <button class="md:hidden text-2xl text-white cursor-pointer">
           <i class="fa-solid fa-bars"></i>
         </button>
-        <ul class="flex md:gap-8 gap-6 max-md:w-full max-md:flex-col">
+        <ul
+          class="flex md:gap-8 gap-6 max-md:w-full max-md:flex-col max-md:mt-3 max-md:hidden"
+        >
           <li><a href="">Home</a></li>
           <li><a href="">About</a></li>
           <li><a href="">Services</a></li>
@@ -63,8 +65,51 @@
           <a href=""><i class="fa-brands fa-dribbble"></i></a>
         </div>
       </header>
-      <h2 class="mt-40 ml-60 text-[20px] font-medium">We Are Digital Agency</h2>
-      <h1 class="mt-10 ml-60 text-[70px] font-medium">Digital and <span class="mb-10  text-[70 px] font-medium "> innovative idea </span></h1>
+      <div class="container mx-auto px-5">
+        <div class="hero max-w-[500px]">
+          <h1 class="mt-40 text-[20px] font-medium">We Are Digital Agency</h1>
+          <h1
+            class="mt-10 leading-[1.2] text-[clamp(1.375rem,0.2841rem+5.4545vw,4.375rem)] font-medium"
+          >
+            Digital And Innovative Idea
+          </h1>
+          <button
+            class="bg-green-400 py-4 px-15 rounded-full hover:bg-blue-500 duration-400"
+          >
+            Explore Work
+          </button>
+        </div>
+      </div>
     </section>
+    <!-- ABOUT SECTION -->
+    <section
+      class="about-main py-30 flex container mx-auto px-5 items-center justify-center gap-5 flex-wrap"
+    >
+      <div class="about-left md:max-w-[350px] lg:max-w-[500px]">
+        <h1 class="text-green-400 md:text-2xl text-lg mb-5">About Us</h1>
+        <h1 class="text-black text-xl lg:text-5xl md:text-3xl">
+          Digital design and development company
+        </h1>
+        <p class="text-gray-400 mt-5 max-md:text-sm max-md:mt-1">
+          There winged grass midst moving earth seed herb fifth you're multiply,
+          you divide cattle stars first cattle was had spirit you're thing,
+          night darkness. Which itself stars creature.
+        </p>
+        <button
+          class="bg-green-400 py-4 px-15 text-white rounded-full hover:bg-blue-500 duration-400 mt-10"
+        >
+          Explore Work
+        </button>
+      </div>
+      <img
+        src="https://preview.colorlib.com/theme/dizzi/img/about_part_img.png"
+        alt=""
+        class="md:w-[350px]"
+      />
+    </section>
+    <!-- ABOUT SECTION -->
+    <!-- PRISING CARDs -->
+    <section></section>
+    <!-- PRISING CARDs -->
   </body>
 </html>
